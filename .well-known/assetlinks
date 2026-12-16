@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.rende.financas",
+      "sha256_cert_fingerprints": ["SUBSTITUIR_PELO_SHA256_DO_KEYSTORE"]
+    }
+  }
+]
