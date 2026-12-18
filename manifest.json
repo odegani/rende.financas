@@ -1,0 +1,17 @@
+{
+  "name": "rende.finanças | degani&lopes",
+  "short_name": "rende.finanças",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F3EB",
+  "theme_color": "#24543B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2830/2830284.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
